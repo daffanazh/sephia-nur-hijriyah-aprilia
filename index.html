@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Sephia Nur Hijriah Aprilia — Rumah Hatiku</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sacramento&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music Player (Optional) -->
+    <div class="music-player" id="musicPlayer">
+        <button id="musicToggle" class="music-btn" aria-label="Toggle Music">
+            <i class="fas fa-heart"></i>
+            <span>Putar Musik</span>
+        </button>
+        <audio id="bgMusic" loop>
+            <!-- Ganti src dengan link audio romantis, misal instrumen piano -->
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="logo">
+            <span class="script-font">Sephia</span>
+            <span class="sub-logo">Nur Hijriah Aprilia</span>
+        </div>
+        <nav class="nav">
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang Kamu</a></li>
+                <li><a href="#dedication">Doa Untuk Kamu</a></li>
+                <li><a href="#gallery">Momen Kita</a></li>
+                <li><a href="#promise">Janji Hatiku</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn" id="loveLetterTrigger" title="Surat Cinta"><i class="far fa-envelope"></i></button>
+            <button class="icon-btn mobile-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-text-col">
+                <span class="tagline">A LOVE LETTER TO MY DEAREST</span>
+                <h1 class="hero-title">Untuk <br><span class="highlight">Kesayangan Aku, Sephia Nur Hijriah Aprilia</span></h1>
+                <p class="hero-subtitle">Wanita yang sangat teduh, sabar, cantik, dan pendidik berjiwa mulia, dan masa depan yang selalu kuperjuangkan dalam doa.</p>
+                <div class="hero-actions">
+                    <a href="#promise" class="btn btn-primary">Janji Untukmu &rarr;</a>
+                    <a href="#about" class="btn btn-outline">Mengenalmu Lebih Dekat</a>
+                </div>
+            </div>
+            <div class="hero-image-col">
+                <div class="arch-frame hero-arch">
+                    <!-- Ganti src dengan foto Sephia utama (atau foto berdua) -->
+                    <img src="pia1.jpg" alt="Sephia Nur Hijriah Aprilia" class="hero-img" id="photoHero" onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop'">
+                    <div class="floating-badge">
+                        <i class="fas fa-heart"></i>
+                        <span>Yang Tersayang</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Highlights -->
+    <section class="highlights">
+        <div class="container highlights-grid">
+            <div class="highlight-card">
+                <div class="card-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                <h3>Pendidik Mulia</h3>
+                <p>Mengajarkan bahasa Al-Qur'an dengan penuh keikhlasan</p>
+            </div>
+            <div class="highlight-card">
+                <div class="card-icon"><i class="fa-solid fa-heart"></i></div>
+                <h3>Ketulusan Hati</h3>
+                <p>Sabar dan meneduhkan di setiap lelahnya hari</p>
+            </div>
+            <div class="highlight-card">
+                <div class="card-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                <h3>Penuh Berkah</h3>
+                <p>Semoga setiap langkah mengajarmu bernilai ibadah</p>
+            </div>
+            <div class="highlight-card">
+                <div class="card-icon"><i class="fa-solid fa-ring"></i></div>
+                <h3>Niat Suci</h3>
+                <p>Menuju ikatan halal yang diridhai Allah SWT</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (POV Cowok) -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="about-image-col">
+                <div class="arch-frame about-arch">
+                    <!-- Ganti src dengan foto Sephia candid atau saat mengajar -->
+                    <img src="foto-sephia-candid.jpg" alt="Sephia mengajar atau tersenyum" class="about-img" id="photoAbout" onerror="this.src='https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=800&auto=format&fit=crop'">
+                </div>
+            </div>
+            <div class="about-text-col">
+                <span class="section-tag">TENTANG SEPHIA DI MATAKU</span>
+                <h2 class="section-title">Bagaimana Hatiku Memilihmu</h2>
+                <p class="about-paragraph">
+                    Sephia, bersyukur sekali aku diberikan kesempatan untuk mengenal dan menyayangimu. Bagiku, kamu bukan sekadar nama, melainkan keteduhan yang hadir di kala duniaku sedang riuh.
+                </p>
+                <p class="about-paragraph">
+                    Melihatmu berjuang, menyapa hari dengan senyuman, dan menjadi sosok yang penuh kelembutan membuatku sadar: kamu adalah definisi rumah tempat hatiku ingin menetap dan berlabuh selamanya.
+                </p>
+                <blockquote class="romantic-quote">
+                    "Kamu adalah jawaban dari doa-doa sunyi yang sering kulangitkan di sepertiga malam."
+                </blockquote>
+                <a href="#dedication" class="btn btn-primary">Penyemangat Untuk Guruku &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Arabic Teacher Dedication Section -->
+    <section class="dedication" id="dedication">
+        <div class="container">
+            <div class="dedication-header">
+                <span class="section-tag">UNTUK GURU BAHASA ARAB TEKEREN!</span>
+                <h2 class="section-title text-center">Keberkahan di Setiap Huruf yang Kau Ajarkan</h2>
+                <div class="arabic-phrase">أَنْتِ بَرَكَةُ حَيَاتِي وَمُعَلِّمَةُ قَلْبِي</div>
+                <p class="arabic-meaning">"Engkau adalah berkah dalam hidupku dan guru bagi hatiku."</p>
+            </div>
+
+            <div class="dedication-grid">
+                <div class="dedication-box">
+                    <div class="box-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                    <h3>Kemuliaan Bahasa Al-Qur'an</h3>
+                    <p>Mengajarkan bahasa Arab bukanlah pekerjaan biasa, Sephia. Itu adalah amanah mulia mengajarkan bahasa surga dan bahasa Al-Qur'an. Setiap kesabaranmu melafalkan makhraj, setiap lelahmu menjelaskan tata bahasa, adalah pahala yang mengalir tanpa henti.</p>
+                </div>
+                <div class="dedication-box">
+                    <div class="box-icon"><i class="fa-solid fa-sparkles"></i></div>
+                    <h3>Doa & Kelancaran Untukmu</h3>
+                    <p>Semoga Allah SWT senantiasa memberikan kelancaran pada lisanmu saat mengajar, melapangkan kesabaranmu menghadapi murid-muridmu, dan melimpahkan keberkahan rezeki serta kesehatan yang tiada putus untukmu, Sephia sayang.</p>
+                </div>
+                <div class="dedication-box">
+                    <div class="box-icon"><i class="fa-solid fa-face-smile-wink"></i></div>
+                    <h3>Penyemangat Saat Lelah</h3>
+                    <p>Jika nanti rasa lelah datang saat jam mengajar terasa padat, ingatlah ada aku di sini yang selalu bangga atas setiap peluhmu. Aku selalu mendoakan agar lelahmu menjadi lillah, dan setiap ilmu yang kau bagikan menjadi saksi kebaikanmu kelak.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Moments / Gallery -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <span class="section-tag">KUMPULAN KEPINGAN CERITA</span>
+                <h2 class="section-title">Momen-Momen yang Kusimpan di Hati</h2>
+                <p class="section-subtitle">Setiap detik bersamamu, setiap senyummu, adalah galeri terindah dalam hidupku.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-card">
+                    <div class="card-img-wrapper">
+                        <!-- Ganti src dengan foto 1 -->
+                        <img src="foto-momen1.jpg" alt="Momen 1" id="photoG1" onerror="this.src='https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=600&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-info">
+                        <h4>Senyum yang Menenangkan</h4>
+                        <p>Senyum paling manis yang selalu mencerahkan hariku.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="card-img-wrapper">
+                        <!-- Ganti src dengan foto 2 -->
+                        <img src="foto-momen2.jpg" alt="Momen 2" id="photoG2" onerror="this.src='https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=600&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-info">
+                        <h4>Dedikasi Seorang Guru</h4>
+                        <p>Betapa anggunnya dirimu saat mendedikasikan waktu untuk ilmu.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="card-img-wrapper">
+                        <!-- Ganti src dengan foto 3 -->
+                        <img src="foto-momen3.jpg" alt="Momen 3" id="photoG3" onerror="this.src='https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-info">
+                        <h4>Kebersamaan Sederhana</h4>
+                        <p>Tawa kecil dan obrolan yang selalu kurindukan setiap hari.</p>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <div class="card-img-wrapper">
+                        <!-- Ganti src dengan foto 4 -->
+                        <img src="foto-momen4.jpg" alt="Momen 4" id="photoG4" onerror="this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=600&auto=format&fit=crop'">
+                    </div>
+                    <div class="card-info">
+                        <h4>Harapan & Doa Bersama</h4>
+                        <p>Langkah kecil yang kita persiapkan menuju impian besar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing & Promise (Halal Goal) -->
+    <section class="promise-banner" id="promise">
+        <div class="promise-overlay"></div>
+        <div class="container promise-content">
+            <span class="promise-tag">MY SACRED PROMISE TO YOU</span>
+            <h2 class="promise-title">Niat Suci untuk Menghalalkanmu</h2>
+            <p class="promise-text">
+                Sephia Nur Hijriah Aprilia, aku tidak hanya ingin menjadi orang yang sekadar singgah dalam hidupmu. <br>
+                Tujuanku bersamamu adalah ikatan yang direstui langit dan bumi. <br>
+                Setiap usaha, doa, dan kerja keras yang kulakukan saat ini adalah demi mempersiapkan hari di mana aku bisa menjabat tangan ayahmu, mengucapkan janji suci, dan menghalalkanmu seutuhnya di hadapan Allah SWT.
+            </p>
+            <p class="promise-subtext">
+                Aku bener-bener sayang sama kamu, Sephia. Terima kasih sudah menjadi sosok yang luar biasa. <br>
+                Bersabarlah sebentar lagi, mari kita jemput masa depan itu bersama-sama.
+            </p>
+            <div class="promise-actions">
+                <button class="btn btn-white" id="openLetterBtn">Buka Surat Hatiku ❤️</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Secret Letter -->
+    <div class="modal" id="letterModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header-decor">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <h3 class="modal-title">Untuk Sephia Nur Hijriah Aprilia</h3>
+            <div class="modal-body">
+                <p>Sayang...</p>
+                <p>Mungkin aku bukan orang yang paling puitis, tapi ketahuilah bahwa setiap kali aku memikirkan masa depan, wajahmulah yang selalu kulihat di sana.</p>
+                <p>Aku sangat mengagumi dedikasimu sebagai guru bahasa Arab, caramu memperlakukan orang lain, dan kelembutan hatimu. Di setiap sujudku, namamu tidak pernah absen kumohonkan agar Allah selalu menjaga, memberkahi, dan mempermudah urusanmu.</p>
+                <p>Pegang erat niat kita ya? Aku bersungguh-sungguh ingin menghalalkanmu, menjadikanmu ratu di rumah kita kelak, dan melangkah bersama hingga ke surga-Nya.</p>
+                <p class="signature">Dengan segenap cintaku,<br><strong>Seseorang yang Selalu Berjuang Untukmu</strong></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-note">Dibuat dengan segenap cinta untuk Sephia Nur Hijriah Aprilia &bull; 2026</p>
+            <p class="footer-subnote">Semoga Allah merestui niat baik kita untuk selalu bersama &amp; segera halal.</p>
+        </div>
+    </footer>
+
+    <!-- Script JS -->
+    <script src="script.js"></script>
+</body>
+</html>
